@@ -1,6 +1,10 @@
 # Split keyboard
-<img width="966" height="584" alt="image" src="https://github.com/user-attachments/assets/54a5aa6f-eb8b-4916-924f-c4d7b3dbd33b" />
-<img width="966" height="584" alt="Screenshot from 2026-12-11 11-30-57" src="https://github.com/user-attachments/assets/0d6fe73a-04e5-4ab6-8407-d82f5ef91a8d" />
+<img width="1152" height="568" alt="image" src="https://github.com/user-attachments/assets/51561366-51cf-4623-8f79-814607b7015d" />
+
+
+
+<img width="990" height="640" alt="Screenshot from 2026-12-11 13-14-14" src="https://github.com/user-attachments/assets/b7f12e87-ee45-47eb-9cd6-a74b65860de2" />
+
 
 
 
