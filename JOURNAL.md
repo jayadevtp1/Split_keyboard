@@ -3,7 +3,7 @@ title: "Wireless Split keyboard "
 github: "https://github.com/jayadevtp1/Split_keyboard"
 description: "I want a Wireless Split keyboard  , so I decided to build it and also I can add custom keys and new features in it. "
 created_at: "2026-12-07"
-total_time: "9h 30m"
+total_time: "14h"
 ---
 
 # December 9, 2026: Schematic completed
@@ -31,7 +31,16 @@ PCB routing sucessful completed. I placed the left and right of the split keyboa
 
 Created a better and professional looking case for split keyboard is completed and also create dthe full fully assembled rendered keyboard in blender .
 
-![](https://fabricate.hackclub-assets.com/550514eda8d0b0efb2a0b9ec146a0a94ae387c1620b515dee0f6aee7d49218d6/image-png/118.png)
-![](https://fabricate.hackclub-assets.com/413959f4f0f902302a3d6826bb3c9c7a18ff9ddaa8524ff0faa25f278c3a0675/image-png/117.png)
+![](https://fabricate.hackclub-assets.com/b32d9c7e62fe28d61237ca95b8a6321b7c06f617100bda70400fb92e51c9a0af/image-png/120.png)
+![](https://fabricate.hackclub-assets.com/d8957cb94d4325bbd99fb0ebc31cf9511e3aa36317acde06fe36a3c83369a10d/image-png/119.png)
 
-**Total time spent: 3h**
+**Total time spent: 5h**
+
+# December 13, 2026: Solve some error and bom
+<!-- fabricate:entry 6144 -->
+
+Some some issues related to routing like placed diodes above the switches  solve that . Create bom file and added all file to the git . I think the project is completed.
+
+![](https://fabricate.hackclub-assets.com/9b22ef074e3b9c0fd94eb2876780d99d5de97ba38b37c5c8c3ca78177b4d3064/image-png/image.png)
+
+**Total time spent: 2h 30m**
