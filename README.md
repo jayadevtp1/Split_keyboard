@@ -13,6 +13,12 @@
 title: Split Keyboard Controller Flowchart
 config:
   theme: dark
+  themeCSS: |
+    .flowchartTitleText {
+      font-size: 24px !important;
+      font-weight: bold !important;
+      fill: #ffffff !important;
+    }
   flowchart:
     curve: stepAfter
 ---
