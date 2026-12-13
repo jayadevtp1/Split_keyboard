@@ -9,32 +9,46 @@
 ## Keyboard Architecture
 
 ```mermaid
+---
+title: Split Keyboard Controller Flowchart
+config:
+  theme: dark
+  flowchart:
+    curve: stepAfter
+---
 flowchart LR
     subgraph RightHalf ["RIGHT HALF — SECONDARY CONTROLLER"]
         direction TB
-        R_Switches["Right Key Matrix / Switches"]
-        R_MCU["ESP32-S3-Zero<br/>(Scans right switches &<br/>transmits key states)"]
+        R_Switches["⌨️ &nbsp; Right Key Matrix /<br/>Switches"]
+        R_MCU["🔲 &nbsp; ESP32-S3-Zero<br/>Scans right switches &<br/>transmits key states"]
         R_Switches --> R_MCU
     end
 
     subgraph LeftHalf ["LEFT HALF — MAIN CONTROLLER"]
         direction TB
-        L_Switches["Left Key Matrix / Switches"]
-        L_MCU["ESP32-S3-Zero<br/>(Scans left switches &<br/>receives right-half data)"]
+        L_Switches["⌨️ &nbsp; Left Key Matrix /<br/>Switches"]
+        L_MCU["🔲 &nbsp; ESP32-S3-Zero<br/>Scans left switches &<br/>receives right-half data"]
         L_Switches --> L_MCU
     end
 
-    Host["Computer / Host PC"]
+    Host["🖥️ &nbsp; Computer / Host<br/>PC"]
 
-    R_MCU -- "ESP-NOW Wireless<br/>(2.4 GHz Wi-Fi radio,<br/>no router required)" --> L_MCU
-    L_MCU -- "USB HID<br/>(Keyboard Output)" --> Host
+    R_MCU <-- "ESP-NOW Wireless<br/>2.4 GHz Wi-Fi radio<br/>No router required" --> L_MCU
+    L_MCU -- "USB HID<br/>Keyboard output" --> Host
 
-    %% Styling
-    style RightHalf fill:#f4f6f8,stroke:#5c6bc0,stroke-width:2px
-    style LeftHalf fill:#f4f6f8,stroke:#26a69a,stroke-width:2px
-    style R_MCU fill:#e8eaf6,stroke:#3f51b5,stroke-width:2px
-    style L_MCU fill:#e0f2f1,stroke:#00897b,stroke-width:2px
-    style Host fill:#fff3e0,stroke:#fb8c00,stroke-width:2px
+    %% Dark Theme Styling
+    style RightHalf fill:#262930,stroke:#666bb2,stroke-width:2px,color:#e0e0e0
+    style LeftHalf fill:#262930,stroke:#4db6ac,stroke-width:2px,color:#e0e0e0
+    
+    style R_Switches fill:#1e2024,stroke:#555555,stroke-width:1px,color:#e0e0e0
+    style L_Switches fill:#1e2024,stroke:#555555,stroke-width:1px,color:#e0e0e0
+    
+    style R_MCU fill:#2b2f3a,stroke:#666bb2,stroke-width:2px,color:#e0e0e0
+    style L_MCU fill:#263535,stroke:#4db6ac,stroke-width:2px,color:#e0e0e0
+    style Host fill:#332b22,stroke:#d9822b,stroke-width:2px,color:#e0e0e0
+    
+    linkStyle default stroke:#a0a0a0,stroke-width:1.5px
+
 ```
 
 
