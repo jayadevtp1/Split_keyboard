@@ -9,5 +9,4 @@
 
 <img width="992" height="800" alt="image" src="https://github.com/user-attachments/assets/dc92b4c3-df93-457b-8e68-b60165523935" />
 
-<img width="2000" height="1647" alt="image" src="https://github.com/user-attachments/assets/e82af54d-aa8d-45d1-9e5a-b68b880bed83" />
-
+<img width="2000" height="1647" alt="image" src="https://github.com/user-attachments/assets/452e8d25-450b-4b0f-8adc-41bc92b81b9b" />
