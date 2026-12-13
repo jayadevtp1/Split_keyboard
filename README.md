@@ -57,6 +57,18 @@ flowchart LR
 
 ```
 
+## Core Features
+
+| No. | Feature | Description |
+| :--- | :--- | :--- |
+| 1 | **Wireless Split Keyboard** | Two keyboard halves operate as one keyboard without a connecting cable. |
+| 2 | **Dual ESP32-S3 Controllers** | Uses two ESP32-S3-Zero boards to control the left and right halves. |
+| 3 | **ESP-NOW Communication** | Transfers key information wirelessly between controllers using 2.4 GHz Wi-Fi. |
+| 4 | **USB HID Support** | Connects to a computer as a standard USB keyboard through the left controller. |
+| 5 | **Independent Key Scanning** | Each ESP32 independently scans its own switch matrix. |
+| 6 | **5 × 6 Key Matrix** | Supports up to 30 matrix positions per half. |
+| 7 | **58 Mechanical Switches** | Supports 29 physical switches per half, according to the proposed layout. |
+| 8 | **Custom Key Mapping** | Allows users to assign different functions to individual keys. |
 
 
 <img width="992" height="800" alt="image" src="https://github.com/user-attachments/assets/dc92b4c3-df93-457b-8e68-b60165523935" />
