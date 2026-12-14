@@ -12,6 +12,6 @@ Id,Designator,Footprint,Quantity,Designation,Unit Cost (INR),Total Cost (INR),Su
 11,"BAT1, BAT2",LiPo_783048_2Pin_JST,2,3.7V_2200mAh_LiPo,237.00,474.00,https://quartzcomponents.com
 12,"KEY1, KEY2, KEY3, KEY4, KEY5, KEY6, KEY7, KEY8, KEY9, KEY10, KEY11, KEY12, KEY13, KEY14, KEY15, KEY16, KEY17, KEY18, KEY19, KEY20, KEY21, KEY22, KEY23, KEY24, KEY25, KEY26, KEY27, KEY28, KEY29, KEY30, KEY31, KEY32, KEY33, KEY34, KEY35, KEY36, KEY37, KEY38, KEY39, KEY40, KEY41, KEY42, KEY43, KEY44, KEY45, KEY46, KEY47, KEY48, KEY49, KEY50, KEY51, KEY52, KEY53, KEY54, KEY55, KEY56, KEY57, KEY58",MX_Switch_3Pin,58,MX_Clicky_Switch,899.00,899.00,https://amazon.in
 Total (INR),,,250,,,5692.96,
-Total (USD),,,250,,,$61.64,Converted at 1 USD = 92.36 INR
-PCB Price (USD),,,1,Custom_PCB,,$21.91,₹2023.61 INR equivalent
-All Total,,,251,,,$83.55,₹7716.57 INR equivalent
+Total (USD),,,250,,,$62,
+PCB Price (USD),,,1,Custom_PCB and 3d printing ,,$41.60,₹3836
+All Total,,,251,,,$103,₹9529 INR equivalent
