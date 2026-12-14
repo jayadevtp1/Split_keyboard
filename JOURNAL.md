@@ -3,7 +3,7 @@ title: "Wireless Split keyboard "
 github: "https://github.com/jayadevtp1/Split_keyboard"
 description: "I want a Wireless Split keyboard  , so I decided to build it and also I can add custom keys and new features in it. "
 created_at: "2026-12-07"
-total_time: "14h"
+total_time: "15h 12m"
 ---
 
 # December 9, 2026: Schematic completed
@@ -44,3 +44,13 @@ Some some issues related to routing like placed diodes above the switches  solve
 ![](https://fabricate.hackclub-assets.com/9b22ef074e3b9c0fd94eb2876780d99d5de97ba38b37c5c8c3ca78177b4d3064/image-png/image.png)
 
 **Total time spent: 2h 30m**
+
+# December 13, 2026 (entry 2): Firmware
+<!-- fabricate:entry 6166 -->
+
+Created a Firmware for the  split keyboard. Create Arduino code for both left and right esp32. The left works as  master and right as slave.left connect with device using Bluetooth hid .
+![](https://fabricate.hackclub-assets.com/87ed359677a46d50f42f727eb1af8aaeb6cc6857ccf9665abac5ca1a5c3200ed/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/3069e0d65e8d9d56a80b247b3d86babda499b4e8ef52def64fa017c83f223097/image-jpeg/124.jpg)
+
+**Total time spent: 1h 12m**
