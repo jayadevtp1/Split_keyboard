@@ -3,7 +3,7 @@ title: "Wireless Split keyboard "
 github: "https://github.com/jayadevtp1/Split_keyboard"
 description: "I want a Wireless Split keyboard  , so I decided to build it and also I can add custom keys and new features in it. "
 created_at: "2026-12-07"
-total_time: "15h 12m"
+total_time: "16h "
 ---
 
 # December 9, 2026: Schematic completed
@@ -53,4 +53,4 @@ Created a Firmware for the  split keyboard. Create Arduino code for both left an
 
 ![](https://fabricate.hackclub-assets.com/3069e0d65e8d9d56a80b247b3d86babda499b4e8ef52def64fa017c83f223097/image-jpeg/124.jpg)
 
-**Total time spent: 1h 12m**
+**Total time spent: 2h **
